@@ -43,31 +43,31 @@ This demonstrates how business rules can be translated into database constraints
 
 A centralized patient directory with searchable records and visual indicators for patient information.
 
-![Patient Management](screenshots/patient-management.jpg)
+![Patient Management](screenshots/patient-management.png)
 
 ### 2. Patient Details
 
 An integrated view of the patient's primary physician, insurance information, and appointment history.
 
-![Patient Details](screenshots/patient-details.jpg)
+![Patient Details](screenshots/patient-details.png)
 
 ### 3. Insurance Claims Dashboard
 
 A visual breakdown of claimed amounts by insurance provider, supporting financial reporting and analysis.
 
-![Insurance Claims](screenshots/insurance-claims.jpg)
+![Insurance Claims](screenshots/insurance-claims.png)
 
 ### 4. Donation Management
 
 An interactive interface for managing donation records, payment methods, amounts, and receipt numbers.
 
-![Donation Management](screenshots/donation-management.jpg)
+![Donation Management](screenshots/donation-management.png)
 
 ### 5. Donation Amount Matrix
 
 A categorized report showing donation counts by payment method and amount range.
 
-![Donation Matrix](screenshots/donation-matrix.jpg)
+![Donation Matrix](screenshots/donation-matrix.png)
 
 ## Technologies Used
 
