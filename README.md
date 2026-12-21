@@ -1,30 +1,118 @@
+
 # Healthcare Management System
 
-An academic team project at the University of Bahrain (ITIS416), built with Oracle APEX, SQL and PL/SQL. This portfolio edition demonstrates relational database design, data cleaning and application reporting.
+An academic team project developed at the University of Bahrain (ITIS416) using Oracle APEX, SQL, and PL/SQL.
 
-## Features
-- Patient, appointment, insurance and donation management.
-- Staging tables and query-generated cleaning log.
-- Duplicate detection using patient email/date of birth and unique donation receipts.
-- Dynamic insurance and donation reports, lookup-driven colors and donation audit triggers.
-- Application role mappings and admin-only authorization.
+The system integrates patient records, appointments, insurance claims, and donation management into a centralized web application.
 
-## Business problem
-A donor may donate multiple times, but a repeated receipt should not inflate totals. The database separates donors from donations and enforces unique receipt numbers.
+## Project Overview
 
-## Repository
-- `database/install.sql`: schema, demonstration seed rows, cleaning logic, views and triggers.
-- `apex/application.sql`: adapted application export; embedded original installation data removed.
-- `tests/checks.sql`: manual Oracle verification queries.
+The project focuses on transforming healthcare requirements into a functional database-driven application, with an emphasis on data accuracy, relational database design, and reporting.
 
-## Setup (not runtime-verified)
-1. Use a disposable clean Oracle schema with a compatible Oracle APEX release (source export: 26.2.2).
-2. Run `database/install.sql` once using SQL Workshop / SQL Scripts.
-3. Import `apex/application.sql` through App Builder, selecting your own workspace, parsing schema and application ID. The export contains placeholder workspace/schema defaults; use import overrides. Do not install supporting objects again.
-4. Configure your own APEX authentication accounts and role mappings; the sample role names are not credentials. Verify authorization before exposing any app.
-5. Run `tests/checks.sql` and test the application pages, audit and authorization manually.
+## Key Features
 
-## Privacy and limitations
-Names, contact details, policy identifiers and free-text notes in staging rows were replaced with demonstration values; original example categories, amounts and most dates were retained. The original workspace and exporter identity were removed from the application export. No original report or screenshots are included. The edited export is not certified by Oracle and has not been imported or executed here. This is an educational prototype, not a production healthcare system.
+- Patient record management
+- Physician and appointment tracking
+- Health insurance management
+- Insurance claims visualization
+- Interactive donation management
+- Donation reporting by payment method and amount
+- Data validation and integrity constraints
+- Automated donation IDs and audit logging
+- Role-based authorization
 
-Team project; publish only with permission from teammates and the course owner where required.
+## My Contributions
+
+- Relational database design and normalization
+- Data cleaning and validation
+- SQL development and testing
+- Implementation of data integrity constraints
+- Application development and reporting using Oracle APEX
+
+## Business Problem and Solution
+
+During data cleaning, a duplicate donation receipt was identified that could affect the accuracy of financial reports.
+
+A unique constraint was applied to receipt numbers, allowing donors to make multiple donations while preventing the same receipt from being recorded twice.
+
+This demonstrates how business rules can be translated into database constraints to improve data reliability.
+
+## Application Screenshots
+
+### 1. Patient Management
+
+A centralized patient directory with searchable records and visual indicators for patient information.
+
+![Patient Management](screenshots/patient-management.jpg)
+
+### 2. Patient Details
+
+An integrated view of the patient's primary physician, insurance information, and appointment history.
+
+![Patient Details](screenshots/patient-details.jpg)
+
+### 3. Insurance Claims Dashboard
+
+A visual breakdown of claimed amounts by insurance provider, supporting financial reporting and analysis.
+
+![Insurance Claims](screenshots/insurance-claims.jpg)
+
+### 4. Donation Management
+
+An interactive interface for managing donation records, payment methods, amounts, and receipt numbers.
+
+![Donation Management](screenshots/donation-management.jpg)
+
+### 5. Donation Amount Matrix
+
+A categorized report showing donation counts by payment method and amount range.
+
+![Donation Matrix](screenshots/donation-matrix.jpg)
+
+## Technologies Used
+
+- Oracle APEX
+- Oracle Database
+- SQL
+- PL/SQL
+- Relational Database Design
+- Data Cleaning
+- Data Visualization
+
+## Repository Structure
+
+| Directory | Description |
+|---|---|
+| apex/ | Oracle APEX application export |
+| database/ | Database schema and installation script |
+| tests/ | SQL validation and testing scripts |
+| screenshots/ | Application interface screenshots |
+
+## Installation
+
+1. Set up an Oracle Database and Oracle APEX workspace.
+2. Execute `database/install.sql` in the appropriate schema.
+3. Import `apex/application.sql` through Oracle APEX App Builder.
+4. Configure the application settings and required user access.
+5. Review and execute `tests/checks.sql` to validate the database.
+
+## Key Learning Outcomes
+
+- Translating business requirements into technical solutions.
+- Designing structured relational databases.
+- Improving data quality through validation and constraints.
+- Developing database-driven applications.
+- Turning operational data into meaningful reports.
+
+## Project Context
+
+University of Bahrain  
+College of Information Technology  
+Course: ITIS416  
+Academic Team Project
+
+The screenshots use demonstration records for portfolio purposes.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/alinasserbh/)
